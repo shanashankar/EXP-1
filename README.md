@@ -126,7 +126,6 @@ Substitute the observed values and verify that the total current entering the no
 **Figure 6:** KCL calculation
 
 ## RESULT
-Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were verified experimentally and through Proteus simulation for the given circuits.
 
 
 Thus, Kirchhoff's Voltage Law (KVL) and Kirchhoff's Current Law (KCL) were verified experimentally and through Proteus simulation for the given circuits.
